@@ -1,0 +1,8 @@
+﻿# Ignorar artefactos comunes
+*.class
+*.jar
+build/
+out/
+.gradle/
+.idea/
+*.log
